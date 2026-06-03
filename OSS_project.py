@@ -10,8 +10,8 @@ from sklearn.model_selection import train_test_split
 X_train, X_test, y_train, y_test = train_test_split(X,y,test_size = 0.2, random_state = 10)
 
 #모델 학습
-from sklearn.tree import DecisionTreeClassifier
-model = DecisionTreeClassifier(random_state=10)
+from sklearn.ensemble import RandomForestClassifier #from sklearn.tree import DecisionTreeClassifier
+model = RandomForestClassifier(random_state=10) #model = DecisionTreeClassifier(random_state=10)
 
 model.fit(X_train, y_train)
 
